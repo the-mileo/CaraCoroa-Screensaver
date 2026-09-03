@@ -33,8 +33,8 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.pctbox = new System.Windows.Forms.PictureBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.radioHead = new System.Windows.Forms.RadioButton();
             this.radioTail = new System.Windows.Forms.RadioButton();
+            this.radioHead = new System.Windows.Forms.RadioButton();
             ((System.ComponentModel.ISupportInitialize)(this.pctbox)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -58,7 +58,8 @@
             // 
             this.pctbox.Location = new System.Drawing.Point(280, 148);
             this.pctbox.Name = "pctbox";
-            this.pctbox.Size = new System.Drawing.Size(200, 200);
+            this.pctbox.Size = new System.Drawing.Size(160, 160);
+            this.pctbox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
             this.pctbox.TabIndex = 1;
             this.pctbox.TabStop = false;
             // 
@@ -73,17 +74,6 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Escolha Cara ou Coroa:";
             // 
-            // radioHead
-            // 
-            this.radioHead.AutoSize = true;
-            this.radioHead.Location = new System.Drawing.Point(21, 21);
-            this.radioHead.Name = "radioHead";
-            this.radioHead.Size = new System.Drawing.Size(57, 20);
-            this.radioHead.TabIndex = 0;
-            this.radioHead.TabStop = true;
-            this.radioHead.Text = "Cara";
-            this.radioHead.UseVisualStyleBackColor = true;
-            // 
             // radioTail
             // 
             this.radioTail.AutoSize = true;
@@ -94,6 +84,17 @@
             this.radioTail.TabStop = true;
             this.radioTail.Text = "Coroa";
             this.radioTail.UseVisualStyleBackColor = true;
+            // 
+            // radioHead
+            // 
+            this.radioHead.AutoSize = true;
+            this.radioHead.Location = new System.Drawing.Point(21, 21);
+            this.radioHead.Name = "radioHead";
+            this.radioHead.Size = new System.Drawing.Size(57, 20);
+            this.radioHead.TabIndex = 0;
+            this.radioHead.TabStop = true;
+            this.radioHead.Text = "Cara";
+            this.radioHead.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
@@ -109,6 +110,7 @@
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 

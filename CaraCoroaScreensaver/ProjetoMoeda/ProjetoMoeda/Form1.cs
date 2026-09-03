@@ -47,10 +47,10 @@ namespace ProjetoMoeda
             }
             if (count % 2 == 0)
             {
-                pctbox.BackgroundImage = Image.FromFile("C:\\Users\\mileo\\OneDrive\\Imagens\\POO\\CoinTailFearHunger.png");
+                pctbox.BackgroundImage = Properties.Resources.CoinTailFearHunger;
             } else
             {
-                pctbox.BackgroundImage = Image.FromFile("C:\\Users\\mileo\\OneDrive\\Imagens\\POO\\CoinHeadFearHunger.png");
+                pctbox.BackgroundImage = Properties.Resources.CoinHeadFearHunger;
             }
 
             count = count + 1;

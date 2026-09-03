@@ -19,7 +19,7 @@ namespace ProjetoScreensaver
         public Form1()
         {
             InitializeComponent();
-            pctbox.BackgroundImage = Image.FromFile("C:\\Users\\mileo\\OneDrive\\Imagens\\POO\\Rher180x180.png");
+            pctbox.BackgroundImage = Properties.Resources.Rher180x180;
             timer1.Start();
         }
 

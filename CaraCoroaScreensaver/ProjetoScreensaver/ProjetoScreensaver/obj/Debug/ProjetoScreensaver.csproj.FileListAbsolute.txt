@@ -8,3 +8,13 @@ C:\Users\mileo\source\repos\POOprojetos\ProjetoScreensaver\ProjetoScreensaver\ob
 C:\Users\mileo\source\repos\POOprojetos\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.csproj.CoreCompileInputs.cache
 C:\Users\mileo\source\repos\POOprojetos\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.exe
 C:\Users\mileo\source\repos\POOprojetos\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.pdb
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\bin\Debug\ProjetoScreensaver.exe.config
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\bin\Debug\ProjetoScreensaver.exe
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\bin\Debug\ProjetoScreensaver.pdb
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.csproj.AssemblyReference.cache
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.Form1.resources
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.Properties.Resources.resources
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.csproj.GenerateResource.cache
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.csproj.CoreCompileInputs.cache
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.exe
+C:\Users\mileo\source\repos\POOprojetos\CaraCoroaScreensaver\ProjetoScreensaver\ProjetoScreensaver\obj\Debug\ProjetoScreensaver.pdb
