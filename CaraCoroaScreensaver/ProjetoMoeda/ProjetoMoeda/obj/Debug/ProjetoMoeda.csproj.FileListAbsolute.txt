@@ -1,0 +1,10 @@
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\bin\Debug\ProjetoMoeda.exe.config
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\bin\Debug\ProjetoMoeda.exe
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\bin\Debug\ProjetoMoeda.pdb
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.csproj.AssemblyReference.cache
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.Form1.resources
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.Properties.Resources.resources
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.csproj.GenerateResource.cache
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.csproj.CoreCompileInputs.cache
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.exe
+C:\Users\mileo\source\repos\ProjetoMoeda\ProjetoMoeda\obj\Debug\ProjetoMoeda.pdb

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mileo\\source\\repos\\POOprojetos\\ProjetoScreensaver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61DFAA84-4AFE-41CA-BE82-6A06FB78BABF}|ProjetoScreensaver\\ProjetoScreensaver.csproj|c:\\users\\mileo\\source\\repos\\pooprojetos\\projetoscreensaver\\projetoscreensaver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{61DFAA84-4AFE-41CA-BE82-6A06FB78BABF}|ProjetoScreensaver\\ProjetoScreensaver.csproj|solutionrelative:projetoscreensaver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DFAA84-4AFE-41CA-BE82-6A06FB78BABF}|ProjetoScreensaver\\ProjetoScreensaver.csproj|c:\\users\\mileo\\source\\repos\\pooprojetos\\projetoscreensaver\\projetoscreensaver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DFAA84-4AFE-41CA-BE82-6A06FB78BABF}|ProjetoScreensaver\\ProjetoScreensaver.csproj|solutionrelative:projetoscreensaver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mileo\\source\\repos\\POOprojetos\\ProjetoScreensaver\\ProjetoScreensaver\\Form1.cs",
+              "RelativeDocumentMoniker": "ProjetoScreensaver\\Form1.cs",
+              "ToolTip": "C:\\Users\\mileo\\source\\repos\\POOprojetos\\ProjetoScreensaver\\ProjetoScreensaver\\Form1.cs",
+              "RelativeToolTip": "ProjetoScreensaver\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T23:38:28.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mileo\\source\\repos\\POOprojetos\\ProjetoScreensaver\\ProjetoScreensaver\\Form1.cs",
+              "RelativeDocumentMoniker": "ProjetoScreensaver\\Form1.cs",
+              "ToolTip": "C:\\Users\\mileo\\source\\repos\\POOprojetos\\ProjetoScreensaver\\ProjetoScreensaver\\Form1.cs [Design]",
+              "RelativeToolTip": "ProjetoScreensaver\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T23:27:31.314Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
